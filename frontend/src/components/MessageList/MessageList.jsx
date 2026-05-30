@@ -13,14 +13,7 @@ export default function MessageList({
         <div className={styles.empty}>What are you working on?</div>
       ) : 
         (conversations||[])
-        // .map((msg, index) => (
-        //   if (!msg || !msg.role) {
-        //     return null;
-        //   }
-        //   return(
-        //   <ChatMessage key={msg.id|| msg.conversation_id||`msg-${index}`} role={msg.role} content={msg.content ||""} />
-        // )
-      // )
+    
       
           .filter(msg => msg && msg.role)
           .map((msg, index) => (
